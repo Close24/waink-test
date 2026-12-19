@@ -1,0 +1,8 @@
+{
+  "appId": "com.waink.test",
+  "appName": "Waink",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
